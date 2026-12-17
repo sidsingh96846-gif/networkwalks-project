@@ -68,3 +68,11 @@ final-report/
 - Document findings professionally with reproducible commands and evidence.
 
 **Author:** Siddharth Singh
+
+
+## Current internship
+
+**DG Interns Hub — VAPT Intern**  
+Remote internship · 1 November 2026 – 31 January 2027 · In progress.
+
+This is an ongoing learning experience. Add only completed, reviewed assignments and sanitized evidence. Do not commit credentials, private keys, client data, or unredacted scan results.

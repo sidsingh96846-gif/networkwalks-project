@@ -76,3 +76,18 @@ final-report/
 Remote internship · 1 November 2026 – 31 January 2027 · In progress.
 
 This is an ongoing learning experience. Add only completed, reviewed assignments and sanitized evidence. Do not commit credentials, private keys, client data, or unredacted scan results.
+
+
+## DG Interns Hub — VAPT internship assignments
+
+Submitted assignment summaries (November 2026):
+
+| Week | Assignment | Topics documented |
+|---|---|---|
+| 1 | Networking Fundamentals & Wireshark | Networking concepts, OSI/TCP-IP, protocols and ports, Wireshark packet capture/TLS handshake analysis, local Nmap exercises |
+| 2 | Linux Basics | Kali Linux, terminal commands, files and directories, reading/searching files, permissions, practical command exercises |
+| 3 | Cybersecurity and VAPT Introduction | Digital assets, cyber risks, CIA Triad, threats/vulnerabilities/attacks/risks, security controls, VA vs PT |
+| 4 | Cybersecurity and VAPT Introduction | Ethical hacking, authorization and scope, VAPT lifecycle, reconnaissance, assessment, reporting and remediation |
+
+The reports were submitted on 8, 16, 19 and 26 November 2026 respectively. The public portfolio intentionally contains summaries rather than copies of the submitted reports. Practical evidence is claimed only where it is present in the corresponding report. Keep original reports, screenshots containing personal information, credentials, private keys, and sensitive target data out of the public repository.
+

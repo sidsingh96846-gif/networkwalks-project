@@ -91,3 +91,8 @@ Submitted assignment summaries (November 2026):
 
 The reports were submitted on 8, 16, 19 and 26 November 2026 respectively. The public portfolio intentionally contains summaries rather than copies of the submitted reports. Practical evidence is claimed only where it is present in the corresponding report. Keep original reports, screenshots containing personal information, credentials, private keys, and sensitive target data out of the public repository.
 
+
+
+## Certificates
+
+- [NetworkWalks — Cybersecurity Internship Certificate](certificates/networkwalks-cybersecurity-internship.md) — issued 31 October 2026; certificate no. NW-83-68F.

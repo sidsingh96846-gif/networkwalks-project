@@ -88,6 +88,7 @@ Submitted assignment summaries (November 2026):
 | 2 | Linux Basics | Kali Linux, terminal commands, files and directories, reading/searching files, permissions, practical command exercises |
 | 3 | Cybersecurity and VAPT Introduction | Digital assets, cyber risks, CIA Triad, threats/vulnerabilities/attacks/risks, security controls, VA vs PT |
 | 4 | Cybersecurity and VAPT Introduction | Ethical hacking, authorization and scope, VAPT lifecycle, reconnaissance, assessment, reporting and remediation |
+| 5 | Reconnaissance and Nmap Fundamentals | Kali Linux networking, IP configuration, default gateway, DNS lookup with `nslookup`, Nmap localhost scans (`nmap` and `nmap -sV`) |
 
 The reports were submitted on 8, 16, 19 and 26 November 2026 respectively. The public portfolio intentionally contains summaries rather than copies of the submitted reports. Practical evidence is claimed only where it is present in the corresponding report. Keep original reports, screenshots containing personal information, credentials, private keys, and sensitive target data out of the public repository.
 
